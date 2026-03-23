@@ -15,9 +15,3 @@ Tech Stack
 	•	Node.js
 	•	Express.js
 
-Project Structure
-Resume-Builder/
-│── Frontend/
-│── Backend/
-│── README.md
-
